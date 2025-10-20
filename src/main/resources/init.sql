@@ -1,3 +1,14 @@
+CREATE TABLE rpg.player (
+    id INT NOT NULL AUTO_INCREMENT,
+    name VARCHAR(50) NOT NULL,
+    title VARCHAR(50) NOT NULL,
+    race INT NOT NULL,
+    profession INT NOT NULL,
+    birthday DATETIME NOT NULL,
+    level INT NOT NULL,
+    banned VARCHAR(1) NOT NULL,
+    PRIMARY KEY (id)
+);
 INSERT INTO rpg.player (id, name, title, race, profession, birthday, level, banned)
 VALUES (1, 'Nius', 'Silent Arrival', 6, 1, '2009-06-09 00:44:40.000000', 33, '\0'),
        (2, 'Nikrashsh', 'NightWolf', 4, 0, '2006-07-09 08:50:40.000000', 58, '\0'),
