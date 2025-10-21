@@ -139,6 +139,7 @@
 
 <script>
     function showList(page_number) {
+        console.log("Trying to load page " + page_number + " ...");
         let url = "/rest/players?";
 
         let countPerPage = $("#count_1").val();
